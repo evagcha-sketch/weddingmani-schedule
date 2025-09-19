@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Πρόγραμμα Τριημέρου – Evangelos & Anna</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --olive:#6B8E23; --terra:#C96A40; --ink:#1F2937; --sub:#6b7280; --line:#eaeaea;
+    }
+    .bg-party{
+      background-image:
+       radial-gradient(12px 12px at 10% 5%, rgba(201,106,64,0.08) 20%, transparent 21%),
+       radial-gradient(10px 10px at 80% 18%, rgba(107,142,35,0.10) 20%, transparent 21%),
+       radial-gradient(8px 8px at 30% 85%, rgba(201,106,64,0.08) 20%, transparent 21%),
+       radial-gradient(6px 6px at 60% 70%, rgba(107,142,35,0.10) 20%, transparent 21%),
+       linear-gradient(180deg, #fff, #fff);
+    }
+    .link{ color:var(--olive); text-decoration: underline; text-underline-offset:2px; }
+  </style>
+</head>
+<body class="min-h-screen text-[15px] text-[color:var(--ink)] bg-party">
+  <main class="max-w-3xl mx-auto px-5 py-10">
+    <header class="text-center mb-6">
+      <h1 class="text-2xl tracking-tight font-medium" style="color:var(--olive)">Πρόγραμμα τριημέρου</h1>
+      <p class="text-sm flex items-center justify-center gap-2" style="color:var(--sub)">
+        <span>🌤️ Καιρός: 18–26°C</span>
+        <a class="link" target="_blank" rel="noreferrer" href="https://www.accuweather.com/en/gr/itylo/2284376/weather-forecast/2284376">Δες πρόγνωση</a>
+      </p>
+      <div class="mt-3 inline-flex gap-2 text-sm items-center justify-center" style="color:var(--sub)">
+        <span>📞</span>
+        <a href="tel:+306930683848" class="underline underline-offset-2">Νύφη: 6930683848</a>
+        <span>•</span>
+        <a href="tel:+306972301094" class="underline underline-offset-2">Γαμπρός: 6972301094</a>
+      </div>
+    </header>
+
+    <section class="space-y-7">
+      <div>
+        <h2 class="text-xl mb-3 font-medium flex items-center gap-2" style="color:var(--terra)">📅 Παρασκευή 26.09</h2>
+        <div class="divide-y" style="border-color:var(--line)">
+          <div class="py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+            <div class="flex-1">
+              <div class="text-[13px]" style="color:var(--sub)">☕ 10:00 – 17:00</div>
+              <div>Υποδοχή καλεσμένων – καφεδάκι στο ξενοδοχείο</div>
+              <div class="text-[13px]" style="color:var(--sub)">📍 Manifest Boutique Hotel</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Manifest%20Boutique%20Hotel%20Oitylo" class="link">📍 Χάρτης</a>
+          </div>
+          <div class="py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+            <div class="flex-1">
+              <div class="text-[13px]" style="color:var(--sub)">✨ 17:00 – 18:30</div>
+              <div>Παραδοσιακό έθιμο – Στρώσιμο Κρεβατιού</div>
+              <div class="text-[13px]" style="color:var(--sub)">📍 Manifest Boutique Hotel</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Manifest%20Boutique%20Hotel%20Oitylo" class="link">📍 Χάρτης</a>
+          </div>
+          <div class="py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+            <div class="flex-1">
+              <div class="text-[13px]" style="color:var(--sub)">🎉🎵 19:00 – 22:30</div>
+              <div>Pre‑wedding party – Aperitivo</div>
+              <div class="text-[13px]" style="color:var(--sub)">📍 Cliba 8, Αρεόπολη</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cliba%208%20Areopoli" class="link">📍 Χάρτης</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-8">
+      <h3 class="text-lg mb-2 font-medium flex items-center gap-2" style="color:var(--olive)">✨ Σημειώσεις</h3>
+      <ul class="list-disc pl-6 space-y-1" style="color:var(--sub)">
+        <li>Αν θέλεις να βαφτείς τη μέρα του γάμου, ενημέρωσε τη νύφη το συντομότερο!</li>
+        <li>Αν θέλεις να φτιάξεις τα μαλλιά σου τη μέρα του γάμου, ενημέρωσε τη νύφη το συντομότερο!</li>
+        <li>Αν θέλεις μασάζ στο δωμάτιο εντός τριημέρου, ενημέρωσε τη νύφη το συντομότερο!</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
